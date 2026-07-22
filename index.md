@@ -100,7 +100,7 @@ Here is a snapshot of the tools and languages I work with:
 
 * **Key Technical Achievement:** This was one of my first programs working with AI and it helped me truelly understand how AI actually views things and that their is as much work in deciding how to train the AI for optiomial results in different fields as there is in building the AI model.
 
-* 🔗 **[Live Demo]([https://your-demo-link.com)**]https://your-demo-link.com)** | 💻 **[GitHub Repository]([[[https://github.com/tziesemer/CS370])**
+* <!--🔗 **[Live Demo]([https://your-demo-link.com)**]https://your-demo-link.com)** |--> 💻 **[GitHub Repository]([[[https://github.com/tziesemer/CS370])**
  
 
 ---
@@ -113,10 +113,10 @@ I'm always open to discussing new opportunities, open-source collaborations, or 
 
  
 
-* 📧 **Email:** [your.email@example.com](mailto:your.email@example.com)
+* 📧 **Email:** [piemaiprograms@gmail.com](mailto:piemaiprograms@gmail.com)
 
-* 💼 **LinkedIn:** [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
+* 💼 **LinkedIn:** [linkedin.com/in/yourprofile](linkedin.com/in/thomas-z-mcmahon-889738188)
 
-* 💻 **GitHub:** [github.com/your-username](https://github.com/your-username)
+* 💻 **GitHub:** [github.com/tziesemer](https://github.com/tziesemer)
 
-* 📄 **[Download My Resume (PDF)](assets/resume.pdf)**
+* 📄 **[Download My Resume (PDF)](Thomas_ZMcMahon_Resume_22JUL2026.docx)**
