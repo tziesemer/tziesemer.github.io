@@ -60,7 +60,7 @@ Here is a snapshot of the tools and languages I work with:
 
 * **Key Technical Achievement:** This is the first time I ever took an existing software and switched the entire tech stack, even the implementation of MongoDB switched since the original used PyMongo. I did a lot of research and tested things out to see what would best fit to ensure that the overall program still operated as intended.
 
-* 🔗 **[Live Demo]([https://your-demo-link.com)**]https://your-demo-link.com)** | 💻 **[GitHub Repository][https://github.com/your-username/your-repo](https://tziesemer.github.io/CS499/)**
+* 🔗 **[Live Demo]([https://your-demo-link.com)**]https://your-demo-link.com)** | 💻 **[GitHub Repository]([https://tziesemer.github.io/CS499/])**
 
  
 
@@ -80,7 +80,7 @@ Here is a snapshot of the tools and languages I work with:
 
 * **Key Technical Achievement:** This was my first real fullstack software where I used multiple frameworks on one project. It helped me truelly understand the idea of APIs and why they are so useful to transfer data between two different systems.
 
-* 🔗 **[Live Demo]([https://your-demo-link.com)**]https://your-demo-link.com)** | 💻 **[GitHub Repository]([https://github.com/your-username/your-repo](https://github.com/tziesemer/cs465-fullstack))**
+* 🔗 **[Live Demo]([https://your-demo-link.com)**]https://your-demo-link.com)** | 💻 **[GitHub Repository]([https://github.com/tziesemer/cs465-fullstack])**
 
 
 
