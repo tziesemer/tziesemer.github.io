@@ -88,19 +88,19 @@ Here is a snapshot of the tools and languages I work with:
 
 
 
-### 📁 Project 3: [CS465 Full stack]
+### 📁 Project 3: [AI Agent Treasure Hunt]
 
-*This was one of my last UnderGrad class projects which took all we had learned to develop our first full stack software*
+*AI agent that was trained to play and beat a simple game called Treasure Hunt*
 
-* **Tech Stack:** MongoDB, Angular, Node.js, Express.js
+* **Tech Stack:** Python, Jupyter Notebook, Keras
 
-* **The Problem:** Company needs a website that will show users possible getaways and what is included.
+* **The Problem:** Train an AI to learn and beat a simple game.
 
-* **The Solution:** I built a website with four main parts: First the server which is customer facing and used Express.js with the normal multi page layout. To make changes to the website and what it had to offer I created an Angular based admin site where a user would authenticate then could add to or update getaways. To store all this data I used MongoDB and to connect the server to the admin site and MongoDB I made the APIs.
+* **The Solution:** I utilized the Q-Learning model where the AI builds out a Q-Table for optimal choices and flucuates between exploration and exploitation with it favoring exploration to start with and exploitation as the table becomes more accurate.
 
-* **Key Technical Achievement:** This was my first real fullstack software where I used multiple frameworks on one project. It helped me truelly understand the idea of APIs and why they are so useful to transfer data between two different systems.
+* **Key Technical Achievement:** This was one of my first programs working with AI and it helped me truelly understand how AI actually views things and that their is as much work in deciding how to train the AI for optiomial results in different fields as there is in building the AI model.
 
-* 🔗 **[Live Demo]([https://your-demo-link.com)**]https://your-demo-link.com)** | 💻 **[GitHub Repository]([https://github.com/your-username/your-repo](https://github.com/tziesemer/cs465-fullstack))**
+* 🔗 **[Live Demo]([https://your-demo-link.com)**]https://your-demo-link.com)** | 💻 **[GitHub Repository]([[[https://github.com/tziesemer/CS370])**
  
 
 ---
