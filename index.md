@@ -1,122 +1,86 @@
 ---
-
 layout: default
-
 title: Home
-
 ---
-
- 
 
 ## 👋 About Me
 
-I am an aspiring software developer who has a BS and is working on an MS in a software development field. I currently work full time in IT Admin for the New York Army National guard and do minimal coding for basic power apps for my unit on top of my regular work. Below are a few of my projects I have worked on for my schools. I am looking to start entry level work to start getting my feet wet and experience before I leave the military to enter the civilian workforce again.
+I am an aspiring software developer with a BS and currently pursuing an MS in Software Development. I currently work full-time in IT Administration for the New York Army National Guard, building Power Apps solutions for my unit alongside regular administrative duties. 
 
- 
+Below are key projects developed through my academic programs and independent technical work. I am seeking entry-level opportunities to build industry experience as I transition from military service to the civilian technology workforce.
 
-* **Seeking:** Remote Part-Time or Internships Software Engineer, Front-End, or Back-End Developer roles.
-
-* **Based in:** Albany, NY or Remote
-
- 
+* **Seeking:**  Full-Time, Part-Time, or Internship roles as a Software Engineer, Back-End Developer, or Full-Stack Developer.
+* **Based in:** Albany, NY; CA; WA (Open to Remote)
 
 ---
-
- 
 
 ## 🛠️ Skills & Technologies
 
 Here is a snapshot of the tools and languages I work with:
 
- 
-
-* **Languages:** Python, JavaScript, Java, HTML/CSS, C++
-
-* **Frameworks & Libraries:** React, Node.js, NoSQL, Express.js, Angular 
-
-* **Tools & DevOps:** Git/GitHub, VS Code, Visual Studio, Jupyter Notebook, PyCharm, Unreal Engine 5, Godot, mangoDB
-
- 
+* **Languages:** TypeScript, JavaScript, Python, Java, C++, HTML/CSS
+* **Frameworks & Libraries:** Node.js, Express.js, React, Angular, Socket.IO, Zustand, Material UI, Keras
+* **Databases:** MongoDB (Mongoose, Multi-Document ACID Transactions), NoSQL
+* **Testing & Quality Assurance:** Vitest, Supertest, MongoMemoryServer, Istanbul Code Coverage
+* **Tools & Platforms:** Git/GitHub, VS Code, Visual Studio, Jupyter Notebook, PyCharm, Unreal Engine 5, Godot
 
 ---
-
- 
 
 ## 🚀 Featured Projects
 
-<!-- *Note: You can find my live tracking boards under my [GitHub Projects](https://github.com/users/YOUR-USERNAME/projects).* -->
+### 📁 Project 1: ScheduleSight — Workforce Scheduling & Operations Platform
 
- 
+Decoupled full-stack platform managing mixed shifts, workstation coverage, and workplace accommodation compliance (Pace University SE 785 Graduate Studio).
 
-### 📁 Project 1: [Salvatore Enhancement / CS499 Capstone]
+* **Tech Stack:** TypeScript, Node.js, Express 4, MongoDB (Mongoose 8), Socket.IO, React 19, Vitest
+* **The Problem:** Organizations coordinating mixed workforces (full-time, part-time, and volunteers) struggle to sync high-level weekly shift planning with daily workstation coverage, while enforcing mandatory physical accommodation rules, role-based access, and peer shift swaps without scheduling conflicts or race conditions.
+* **The Solution:** Engineered a decoupled full-stack architecture with a TypeScript/Express REST and Socket.IO real-time backend. Built role-based access control (Worker, Manager, Admin), automated workstation accommodation conflict detection, in-app push alerts, and an immutable compliance audit trail.
+* **Key Technical Achievement:** Solely architected 100% of the backend server, database schemas, and testing infrastructure. Implemented multi-document MongoDB ACID transactions for atomic peer-to-peer shift swaps, and engineered full-stack automated test suites using Vitest, Supertest, and `mongodb-memory-server` replica sets.
+* 💻 [GitHub Repository](https://github.com/tzmcmahon/SE785ScheduleSight)
 
-*Upgrading a previous project to a more modern and maintainable system*
+
+
+### 📁 Project 2: Salvatore Enhancement (CS499 Capstone)
+
+Upgrading an existing legacy project to a modern, maintainable web architecture.
 
 * **Tech Stack:** Angular, Node.js, MongoDB, Express.js
+* **The Problem:** An earlier coursework project utilized Python and PyMongo for an animal shelter database search. The application needed modernization to leverage modern JavaScript full-stack frameworks and single-page application (SPA) patterns.
+* **The Solution:** Migrated the tech stack to Angular on the front end and an Express/Node.js API backend. Angular components enabled dynamic UI updates without full-page reloads, significantly improving search responsiveness.
+* **Key Technical Achievement:** Executed a full end-to-end migration of legacy software to a modern MEAN stack, including replacing the data access layer and redesigning state handling to maintain uninterrupted business logic.
+* 💻 [GitHub Project / Demo](https://tziesemer.github.io/CS499/)
 
-* **The Problem:** My CS340 class had me build a animal shelter search website using python and MangoDB. It felt it could benifit from switching to a javascript based tech stack and being updated with some modern web development frameworks.
 
-* **The Solution:** I decided on Angular both to practice the framework and because I believed that the swapping of elements rather than reloading the entire page or switching between pages would better serve the search function at the core of the site.
 
-* **Key Technical Achievement:** This is the first time I ever took an existing software and switched the entire tech stack, even the implementation of MongoDB switched since the original used PyMongo. I did a lot of research and tested things out to see what would best fit to ensure that the overall program still operated as intended.
+### 📁 Project 3: CS465 Full-Stack Vacation Booking Platform
 
-* <!--🔗 **[Live Demo]([https://your-demo-link.com)**]https://your-demo-link.com)** |--> 💻 **[GitHub Repository](https://tziesemer.github.io/CS499/)**
-
- 
-
-<br>
-
- 
-
-### 📁 Project 2: [CS465 Full stack]
-
-*This was one of my last UnderGrad class projects which took all we had learned to develop our first full stack software*
+A multi-tier web application built to explore full-stack integration and RESTful API architecture.
 
 * **Tech Stack:** MongoDB, Angular, Node.js, Express.js
-
-* **The Problem:** Company needs a website that will show users possible getaways and what is included.
-
-* **The Solution:** I built a website with four main parts: First the server which is customer facing and used Express.js with the normal multi page layout. To make changes to the website and what it had to offer I created an Angular based admin site where a user would authenticate then could add to or update getaways. To store all this data I used MongoDB and to connect the server to the admin site and MongoDB I made the APIs.
-
-* **Key Technical Achievement:** This was my first real fullstack software where I used multiple frameworks on one project. It helped me truelly understand the idea of APIs and why they are so useful to transfer data between two different systems.
-
-* <!--🔗 **[Live Demo]([https://your-demo-link.com)**]https://your-demo-link.com)** |--> 💻 **[GitHub Repository](https://github.com/tziesemer/cs465-fullstack)**
+* **The Problem:** A travel provider required an online platform to showcase vacation packages to prospective clients, accompanied by an authenticated administrative panel for package management.
+* **The Solution:** Implemented a decoupled architecture featuring an Express-driven customer-facing site, an Angular administrative SPA with authentication guards, and a secure RESTful API layer connecting both front-ends to MongoDB.
+* **Key Technical Achievement:** Successfully engineered multi-tier architecture with role-based access control, reinforcing best practices for REST API design and cross-system data transfer.
+* 💻 [GitHub Repository](https://github.com/tziesemer/cs465-fullstack)
 
 
 
-<br>
+### 📁 Project 4: AI Agent Treasure Hunt
 
-
-
-### 📁 Project 3: [AI Agent Treasure Hunt]
-
-*AI agent that was trained to play and beat a simple game called Treasure Hunt*
+Reinforcement learning agent trained to solve and navigate a grid-based maze environment.
 
 * **Tech Stack:** Python, Jupyter Notebook, Keras
-
-* **The Problem:** Train an AI to learn and beat a simple game.
-
-* **The Solution:** I utilized the Q-Learning model where the AI builds out a Q-Table for optimal choices and flucuates between exploration and exploitation with it favoring exploration to start with and exploitation as the table becomes more accurate.
-
-* **Key Technical Achievement:** This was one of my first programs working with AI and it helped me truelly understand how AI actually views things and that their is as much work in deciding how to train the AI for optiomial results in different fields as there is in building the AI model.
-
-* <!--🔗 **[Live Demo]([https://your-demo-link.com)**]https://your-demo-link.com)** |--> 💻 **[GitHub Repository](https://github.com/tziesemer/CS370)**
- 
+* **The Problem:** Train an autonomous agent to navigate a maze game and optimize reward accumulation with minimal human intervention.
+* **The Solution:** Implemented deep Q-learning with an exploration-versus-exploitation ($\epsilon$-greedy) strategy, allowing the agent to discover optimal state-action policies as the Q-value estimations converged.
+* **Key Technical Achievement:** Tuned discount factors, learning rates, and reward schemas to prevent local minima traps, gaining deep practical insight into training dynamics and reinforcement learning mechanics.
+* 💻 [GitHub Repository](https://github.com/tziesemer/CS370)
 
 ---
 
- 
-
 ## 📬 Connect with Me
 
-I'm always open to discussing new opportunities, open-source collaborations, or tech in general!
-
- 
+I am always open to discussing new opportunities, open-source collaborations, or technology in general!
 
 * 📧 **Email:** [piemaiprograms@gmail.com](mailto:piemaiprograms@gmail.com)
-
 * 💼 **LinkedIn:** [linkedin.com/in/thomas-z-mcmahon-889738188](https://www.linkedin.com/in/thomas-z-mcmahon-889738188/)
-
 * 💻 **GitHub:** [github.com/tziesemer](https://github.com/tziesemer)
-
-* 📄 **[Download My Resume (PDF)](Thomas_ZMcMahon_Resume_22JUL2026.docx)**
+* 📄 **Resume:** [Download My Resume (PDF)](https://github.com/tziesemer/tziesemer.github.io/blob/main/Thomas_ZMcMahon_Resume_22JUL2026.docx)
