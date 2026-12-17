@@ -83,4 +83,4 @@ I am always open to discussing new opportunities, open-source collaborations, or
 * 📧 **Email:** [piemaiprograms@gmail.com](mailto:piemaiprograms@gmail.com)
 * 💼 **LinkedIn:** [linkedin.com/in/thomas-z-mcmahon-889738188](https://www.linkedin.com/in/thomas-z-mcmahon-889738188/)
 * 💻 **GitHub:** [github.com/tziesemer](https://github.com/tziesemer)
-* 📄 **Resume:** [Download My Resume (PDF)](https://github.com/tziesemer/tziesemer.github.io/blob/main/THOMAS JAMES Z MCMAHON_17DEC26.pdf)
+* 📄 **Resume:** [Download My Resume (PDF)](https://github.com/tziesemer/tziesemer.github.io/blob/main/THOMAS JAMES Z MCMAHON_17DEC26 .pdf)
